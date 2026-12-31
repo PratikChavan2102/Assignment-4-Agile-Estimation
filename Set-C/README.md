@@ -63,3 +63,15 @@ Team members use Planning Poker cards to estimate each user story. After discuss
 ### Reason for Selection
 
 These user stories are selected because they provide basic patient access and doctor search functionality. Patients can register, log in, and search for doctors before booking appointments.
+
+## 4. Sprint Goal
+
+The goal of Sprint 1 is to develop basic patient registration, login, and doctor search functionality for the Hospital Appointment Booking System.
+
+### Sprint Objectives
+
+- Allow patients to register an account.
+- Provide secure patient login functionality.
+- Enable patients to search for available doctors.
+- Display doctor information.
+- Test all implemented functionalities.
