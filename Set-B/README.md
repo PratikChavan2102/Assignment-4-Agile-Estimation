@@ -76,3 +76,26 @@ The goal of Sprint 1 is to develop basic user registration, login, restaurant br
 - Enable users to browse available restaurants.
 - Display food items and menu details.
 - Test all implemented functionalities.
+
+## 5. Task Breakdown and Team Member Assignment
+
+| Sr. No. | User Story | Tasks | Assigned To |
+|---|---|---|---|
+| 1 | User Registration | Design registration screen | Student A |
+| | | Develop registration functionality | Student B |
+| | | Test registration form | Student C |
+| 2 | User Login | Design login screen | Student A |
+| | | Develop login functionality | Student B |
+| | | Test login functionality | Student C |
+| 3 | Browse Restaurants | Design restaurant listing screen | Student A |
+| | | Develop restaurant listing functionality | Student B |
+| | | Test restaurant browsing | Student C |
+| 4 | View Food Menu | Design food menu screen | Student A |
+| | | Develop food menu functionality | Student B |
+| | | Test food menu display | Student C |
+
+### Team Responsibilities
+
+- Student A: UI Design and Frontend Development
+- Student B: Backend Development and Database Management
+- Student C: Testing and Validation
