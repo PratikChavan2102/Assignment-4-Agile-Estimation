@@ -58,3 +58,15 @@ The team uses Planning Poker cards to estimate each user story. After discussion
 ### Reason for Selection
 
 These user stories are selected because they provide basic user access and book search functionality required for the Online Library Management System.
+
+
+## 4. Sprint Goal
+
+The goal of Sprint 1 is to develop basic user registration, login, and book search functionality for the Online Library Management System.
+
+### Sprint Objectives
+
+- Allow new users to register in the system.
+- Provide secure login functionality.
+- Enable users to search for available books.
+- Test all implemented functionalities.
