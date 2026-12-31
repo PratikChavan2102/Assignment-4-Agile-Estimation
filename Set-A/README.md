@@ -70,3 +70,18 @@ The goal of Sprint 1 is to develop basic user registration, login, and book sear
 - Provide secure login functionality.
 - Enable users to search for available books.
 - Test all implemented functionalities.
+
+
+## 5. Task Breakdown and Team Member Assignment
+
+| Sr. No. | User Story | Tasks | Assigned To |
+|---|---|---|---|
+| 1 | User Registration | Design registration page | Student A |
+|  |  | Develop registration functionality | Student B |
+|  |  | Test registration form | Student C |
+| 2 | User Login | Design login page | Student A |
+|  |  | Develop login functionality | Student B |
+|  |  | Test login functionality | Student C |
+| 3 | Search Books | Design book search interface | Student A |
+|  |  | Develop database search query | Student B |
+|  |  | Test book search functionality | Student C |
