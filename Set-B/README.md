@@ -64,3 +64,15 @@ Team members use Planning Poker cards to estimate each user story. After discuss
 ### Reason for Selection
 
 These user stories are selected because they provide basic user access and restaurant browsing functionality. Users can register, log in, browse restaurants, and view food menus before placing orders.
+
+## 4. Sprint Goal
+
+The goal of Sprint 1 is to develop basic user registration, login, restaurant browsing, and food menu viewing functionality for the Food Delivery Mobile Application.
+
+### Sprint Objectives
+
+- Allow new users to register in the application.
+- Provide login functionality.
+- Enable users to browse available restaurants.
+- Display food items and menu details.
+- Test all implemented functionalities.
