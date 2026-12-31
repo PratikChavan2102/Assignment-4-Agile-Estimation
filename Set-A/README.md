@@ -109,3 +109,29 @@ Sprint Capacity = Team Size × Working Days × Hours per Day
 ### Total Sprint Capacity
 
 150 Hours
+
+
+## 7. Sprint Commitment
+
+- Total Selected Story Points = 13
+- Team Sprint Capacity = 150 Hours
+- Sprint Duration = 2 Weeks
+- Team Size = 3 Students
+
+### Commitment Confirmation
+
+The team has selected 13 story points for Sprint 1. Based on the available team capacity, the team confirms its commitment to complete the selected user stories within the sprint duration.
+
+## 8. Expected Output
+
+- User Story Estimation Table
+- Sprint 1 Backlog
+- Sprint Goal
+- Task Breakdown
+- Team Member Assignments
+- Sprint Capacity Calculation
+- Sprint Commitment
+
+## 9. Conclusion
+
+Agile Estimation and Sprint Planning help the team estimate work, distribute responsibilities, and complete selected user stories within the sprint duration.
