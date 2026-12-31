@@ -75,3 +75,23 @@ The goal of Sprint 1 is to develop basic patient registration, login, and doctor
 - Enable patients to search for available doctors.
 - Display doctor information.
 - Test all implemented functionalities.
+
+## 5. Task Breakdown and Team Member Assignment
+
+| Sr. No. | User Story | Tasks | Assigned To |
+|---|---|---|---|
+| 1 | Patient Registration | Design registration page | Student A |
+| | | Develop registration functionality | Student B |
+| | | Test registration form | Student C |
+| 2 | Patient Login | Design login page | Student A |
+| | | Develop login functionality | Student B |
+| | | Test login functionality | Student C |
+| 3 | Search Doctors | Design doctor search page | Student A |
+| | | Develop doctor search functionality | Student B |
+| | | Test doctor search functionality | Student C |
+
+### Team Responsibilities
+
+- Student A: Frontend Design
+- Student B: Backend Development and Database Management
+- Student C: Testing and Validation
