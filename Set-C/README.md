@@ -113,3 +113,29 @@ Total Capacity = 3 × 10 × 5
 **Total Sprint Capacity = 150 Hours**
 
 The team has a total capacity of 150 hours for Sprint 1.
+
+## 7. Sprint Commitment
+
+The team has selected 3 user stories for Sprint 1 with a total of 13 story points.
+
+- Patient Registration: 5 Story Points
+- Patient Login: 3 Story Points
+- Search Doctors: 5 Story Points
+
+**Total Sprint Commitment = 13 Story Points**
+
+The team agrees to complete the selected user stories within the 2-week sprint, subject to the planned task estimates and team availability.
+
+## 8. Expected Output
+
+At the end of Sprint 1, the system will provide:
+
+- Patient registration functionality.
+- Secure patient login functionality.
+- Doctor search functionality.
+- Doctor information display.
+- Tested and working basic features.
+
+## 9. Conclusion
+
+Agile estimation and sprint planning help the team organize work effectively. Planning Poker is used to estimate user stories, tasks are assigned to team members, and sprint capacity is calculated. This helps the team complete the selected 13 story points during Sprint 1.
