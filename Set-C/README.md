@@ -95,3 +95,21 @@ The goal of Sprint 1 is to develop basic patient registration, login, and doctor
 - Student A: Frontend Design
 - Student B: Backend Development and Database Management
 - Student C: Testing and Validation
+
+## 6. Sprint Capacity Calculation
+
+### Team Capacity
+
+- Number of Team Members: 3
+- Sprint Duration: 10 Working Days
+- Working Hours per Day: 5 Hours
+
+### Capacity Calculation
+
+Total Capacity = Number of Team Members × Working Days × Hours per Day
+
+Total Capacity = 3 × 10 × 5
+
+**Total Sprint Capacity = 150 Hours**
+
+The team has a total capacity of 150 hours for Sprint 1.
