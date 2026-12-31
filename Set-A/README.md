@@ -36,3 +36,25 @@ The team uses Planning Poker cards to estimate each user story. After discussion
 - 5 Points – Medium Complexity
 - 8 Points – High Complexity
 - 13 Points – Very High Complexity
+
+
+
+## 3. Sprint 1 Backlog
+
+### Sprint Duration
+2 Weeks (10 Working Days)
+
+### Selected User Stories
+
+| Sr. No. | User Story | Story Points | Priority |
+|---|---|---:|---|
+| 1 | User Registration | 5 | High |
+| 2 | User Login | 3 | High |
+| 3 | Search Books | 5 | High |
+
+### Total Story Points
+5 + 3 + 5 = 13 Story Points
+
+### Reason for Selection
+
+These user stories are selected because they provide basic user access and book search functionality required for the Online Library Management System.
