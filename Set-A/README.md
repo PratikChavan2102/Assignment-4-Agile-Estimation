@@ -85,3 +85,27 @@ The goal of Sprint 1 is to develop basic user registration, login, and book sear
 | 3 | Search Books | Design book search interface | Student A |
 |  |  | Develop database search query | Student B |
 |  |  | Test book search functionality | Student C |
+
+
+
+## 6. Sprint Capacity Calculation
+
+### Team Details
+
+- Team Size: 3 Students
+- Working Days: 10 Days
+- Working Hours per Day: 5 Hours
+
+### Sprint Capacity Formula
+
+Sprint Capacity = Team Size × Working Days × Hours per Day
+
+### Calculation
+
+= 3 × 10 × 5
+
+= 150 Hours
+
+### Total Sprint Capacity
+
+150 Hours
