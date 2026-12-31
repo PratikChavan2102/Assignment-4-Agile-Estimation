@@ -8,3 +8,31 @@
 | 4 | Issue Books | As a user, I want to issue books so that I can borrow books from the library. |
 | 5 | Return Books | As a user, I want to return books so that I can complete my borrowing process. |
 | 6 | Update Profile | As a user, I want to update my profile so that my personal information remains correct. |
+
+
+
+## 2. Story Point Estimation (Planning Poker)
+
+Planning Poker is an Agile estimation technique used by team members to estimate the complexity of user stories using story points.
+
+| Sr. No. | User Story | Story Points | Complexity |
+|---|---|---:|---|
+| 1 | User Registration | 5 | Medium |
+| 2 | User Login | 3 | Low |
+| 3 | Search Books | 5 | Medium |
+| 4 | Issue Books | 8 | High |
+| 5 | Return Books | 5 | Medium |
+| 6 | Update Profile | 3 | Low |
+
+### Estimation Method
+
+The team uses Planning Poker cards to estimate each user story. After discussion, the team agrees on the final story points.
+
+### Story Point Scale
+
+- 1 Point – Very Simple
+- 2 Points – Simple
+- 3 Points – Low Complexity
+- 5 Points – Medium Complexity
+- 8 Points – High Complexity
+- 13 Points – Very High Complexity
