@@ -16,3 +16,29 @@ A Hospital Appointment Booking System is developed using Agile methodology to al
 | 4 | Book Appointment | As a patient, I want to book an appointment so that I can consult a doctor. |
 | 5 | View Appointments | As a patient, I want to view my appointments so that I can track my bookings. |
 | 6 | Manage Doctor Schedule | As a doctor, I want to manage my schedule so that patients can book available time slots. |
+
+## 2. Story Point Estimation (Planning Poker)
+
+Planning Poker is an Agile estimation technique used to estimate the complexity of user stories using story points.
+
+| Sr. No. | User Story | Story Points | Complexity |
+|---|---|---:|---|
+| 1 | Patient Registration | 5 | Medium |
+| 2 | Patient Login | 3 | Low |
+| 3 | Search Doctors | 5 | Medium |
+| 4 | Book Appointment | 8 | High |
+| 5 | View Appointments | 3 | Low |
+| 6 | Manage Doctor Schedule | 8 | High |
+
+### Estimation Method
+
+Team members use Planning Poker cards to estimate each user story. After discussion, the team agrees on the final story points.
+
+### Story Point Scale
+
+- 1 Point – Very Simple
+- 2 Points – Simple
+- 3 Points – Low Complexity
+- 5 Points – Medium Complexity
+- 8 Points – High Complexity
+- 13 Points – Very High Complexity
