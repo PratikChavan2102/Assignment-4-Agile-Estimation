@@ -42,3 +42,25 @@ Team members use Planning Poker cards to estimate each user story. After discuss
 - 5 Points – Medium Complexity
 - 8 Points – High Complexity
 - 13 Points – Very High Complexity
+
+## 3. Sprint 1 Backlog
+
+### Sprint Duration
+2 Weeks (10 Working Days)
+
+### Selected User Stories
+
+| Sr. No. | User Story | Story Points | Priority |
+|---|---|---:|---|
+| 1 | User Registration | 5 | High |
+| 2 | User Login | 3 | High |
+| 3 | Browse Restaurants | 5 | High |
+| 4 | View Food Menu | 3 | High |
+
+### Total Story Points
+
+5 + 3 + 5 + 3 = 16 Story Points
+
+### Reason for Selection
+
+These user stories are selected because they provide basic user access and restaurant browsing functionality. Users can register, log in, browse restaurants, and view food menus before placing orders.
